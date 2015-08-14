@@ -4,7 +4,7 @@
 * Lua VM指令在文档[A No-Frills Introduction to Lua 5.1 VM Instructions](http://luaforge.net/docman/83/98/ANoFrillsIntroToLua51VMInstructions.pdf)中
 * [Yueliang](http://luaforge.net/projects/yueliang/)项目（用Lua实现Lua VM），其中的大量的源码注释，可以帮助理解相关的C代码
 * LuaAnnotate - C代码注释，注释单独存放在外部文件中，用某些文本工具可以将注释嵌入显示在代码中
-* [http://stevedonovan.github.com/lua-5.1.4](stevedonovan.github.com/lua-5.1.4) 包含LuaAnnotate注释的源码
+* [stevedonovan.github.com/lua-5.1.4](http://stevedonovan.github.com/lua-5.1.4) 包含LuaAnnotate注释的源码
 * 可在[http://www.lua.org/source/](http://www.lua.org/source/)网站上浏览Lua源码
 
 ### 模块结构
