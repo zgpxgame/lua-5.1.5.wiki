@@ -1,5 +1,3 @@
-# Lua源码阅读笔记（1）
-
 ## 概览
 
 * Lua有关的[论文](http://www.lua.org/docs.html)和[The Lua Architecture](http://pgl.yoyo.org/lua/docs/luaarchitecture.doc)从各个方面论述了Lua的实现
